@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TokenCheck — plain-English Solana token safety check</title>
+<meta name="description" content="Paste a Solana token address and get a plain-English safety check: liquidity, holder concentration, mint and freeze authority, sell pressure. Powered by CoinGecko onchain data.">
+<meta property="og:title" content="TokenCheck — is this Solana token safe to buy?">
+<meta property="og:description" content="A plain-English safety check for any Solana token. Liquidity, holders, authorities and sell pressure in one verdict card.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230E7C66'/%3E%3Cpath d='M9 16.5l5 5 9-11' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="TokenCheck home">
+    <span class="brand-mark" aria-hidden="true"></span>TokenCheck
+  </a>
+  <span class="top-note">Solana safety check</span>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="foot">
+  <p>Market data from CoinGecko's onchain API. Updated live on every check.</p>
+  <p>TokenCheck is a data reader, not financial advice. Always do your own research.</p>
+</footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
